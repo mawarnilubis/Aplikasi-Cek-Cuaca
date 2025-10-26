@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+{{>head}}
+<body>
+  <div class="main-content">
+    {{>header}}
+
+    <section class="faq-section">
+      <p>{{teksBantuan}}</p>
+
+      <div class="faq-item">
+        <h3>a) Halaman ini digunakan untuk apa?</h3>
+        <p>Untuk menampilkan <b>FAQ</b> (Frequently Asked Questions) seputar aplikasi cek cuaca: cara pakai, sumber data, dan troubleshooting.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>b) Apa itu API?</h3>
+        <p>API (Application Programming Interface) adalah antarmuka yang memungkinkan aplikasi saling berkomunikasi/bertukar data melalui protokol HTTP/JSON.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>c) API apa yang digunakan dalam aplikasi ini?</h3>
+        <p><b>Weatherstack</b> untuk data cuaca dan <b>OpenStreetMap (Nominatim)</b> untuk geocode lokasi.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>d) Pola arsitektur API yang dipakai?</h3>
+        <p><b>RESTful</b>—sumber daya diakses via endpoint HTTP (GET), data dikembalikan dalam format JSON, stateless.</p>
+        <p>
+          Lampiran gambar arsitektur (contoh):<br>
+          <img src="/img/api-arsitektur.png" alt="Arsitektur REST" style="max-width:100%;border-radius:8px;margin-top:8px;">
+        </p>
+      </div>
+
+    </section>
+  </div>
+
+  {{>footer}}
+</body>
+</html>

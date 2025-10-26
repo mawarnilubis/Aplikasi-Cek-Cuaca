@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+{{>head}}
+<body>
+  <div class="main-content">
+    {{>header}}
+
+    <section class="news-section">
+      <div class="news-header">
+        <h1 class="news-title">Berita Cuaca Terkini</h1>
+        <p class="news-subtitle">Informasi berita terbaru dari Mediastack API</p>
+      </div>
+
+      <!-- Daftar berita -->
+      <div class="news-container">
+        {{#if articles.length}}
+          {{#each articles}}
+            <div class="news-card">
+              <img src="{{this.image}}" alt="{{this.title}}" class="news-img" onerror="this.style.display='none'">
+              <div class="news-body">
+                <h3 class="news-title-item">{{this.title}}</h3>
+                <p class="news-desc">{{this.description}}</p>
+                <p class="news-meta">
+                  <b>Sumber:</b> {{this.source}} | 
+                  <b>Tanggal:</b> {{this.published_at}}
+                </p>
+                <a href="{{this.url}}" target="_blank" class="news-link">Baca Selengkapnya</a>
+              </div>
+            </div>
+          {{/each}}
+        {{else}}
+          <p>Tidak ada berita ditemukan.</p>
+        {{/if}}
+      </div>
+    </section>
+  </div>
+
+  {{>footer}}
+</body>
+</html>

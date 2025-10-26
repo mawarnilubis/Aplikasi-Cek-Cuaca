@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+{{>head}}
+<body>
+  <div class="main-content">
+    {{>header}}
+
+    <section class="about-section">
+      <div class="about-card">
+        <img src="/img/mawar.jpg" alt="Foto Pengembang" class="portrait" />
+
+        <div class="about-info">
+          <p class="app-desc">
+            Aplikasi ini membantu pengguna mendapatkan informasi cuaca terkini berdasarkan lokasi.
+            Data cuaca: <b>Weatherstack API</b>. Data lokasi: <b>OpenStreetMap (Nominatim)</b>.
+          </p>
+
+          <hr />
+
+          <h2>CV Singkat</h2>
+          <ul class="contact-list">
+            <li><b>Nama:</b> {{nama}}</li>
+            <li><b>Email:</b> mawarnilubis4@gmail.com</li>
+            <li><b>Pendidikan:</b> S1 Informatika, Universitas Negeri Padang</li>
+            <li><b>Hobi:</b> Olahraga</li>
+            <li><b>Minat:</b> Web Dev, Machine Learning</li>
+            <li><b>Skill:</b> JavaScript, Node.js, Express, Handlebars, Git</li>
+            <li><b>Versi Aplikasi:</b> 1.0.0</li>
+          </ul>
+
+          <h3>Tujuan Aplikasi</h3>
+          <p>Memberikan info cuaca secara cepat, ringan, dan mudah dipahami untuk kebutuhan harian.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  {{>footer}}
+</body>
+</html>

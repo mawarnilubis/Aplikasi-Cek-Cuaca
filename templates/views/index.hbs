@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+{{>head}}
+<body>
+  <div class="main-content">
+    {{>header}}
+
+    <p>Gunakan website ini untuk menemukan informasi cuaca!</p>
+
+    <form>
+      <input placeholder="Masukkan lokasi" />
+      <button>Cari Lokasi</button>
+    </form>
+
+    <!-- kotak hasil cuaca -->
+    <div class="weather-box" id="weather-box" style="display:none;">
+      <div class="weather-icon" id="weather-icon">☀️</div>
+      <div class="weather-location" id="pesan-1"></div>
+      <div class="weather-info" id="pesan-2"></div>
+    </div>
+  </div>
+
+  {{>footer}}
+
+  <script src="/js/app.js"></script>
+</body>
+</html>
